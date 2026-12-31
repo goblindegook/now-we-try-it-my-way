@@ -6,6 +6,7 @@ const FLAGS: Record<string, string> = {
   indian: '🇮🇳',
   italian: '🇮🇹',
   portuguese: '🇵🇹',
+  spanish: '🇪🇸',
 }
 
 export function cuisineToFlag(cuisine: string): string {
